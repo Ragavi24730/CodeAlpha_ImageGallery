@@ -1,0 +1,300 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CodeAlpha Image Gallery</title>
+
+    <!-- Google Font -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <!-- ================= NAVBAR ================= -->
+
+    <header>
+
+        <nav class="navbar">
+
+            <div class="logo">
+                <i class="fa-solid fa-camera-retro"></i>
+                Image Gallery
+            </div>
+
+            <ul>
+
+                <li><a href="#home">Home</a></li>
+
+                <li><a href="#gallery">Gallery</a></li>
+
+                <li><a href="#contact">Contact</a></li>
+
+            </ul>
+
+        </nav>
+
+    </header>
+
+    <!-- ================= HERO SECTION ================= -->
+
+    <section class="hero" id="home">
+
+        <div class="hero-content">
+
+            <h1>Discover Beautiful Moments</h1>
+
+            <p>
+                Explore stunning Nature, City, Animal, Mountain and Beach
+                photographs with a smooth and interactive gallery experience.
+            </p>
+
+            <a href="#gallery" class="btn">
+                Explore Gallery
+            </a>
+
+        </div>
+
+    </section>
+
+    <!-- ================= FILTER BUTTONS ================= -->
+
+    <section class="filter-section">
+
+        <h2>Gallery Collection</h2>
+
+        <div class="filter-buttons">
+
+            <button class="active" onclick="filterImages('all')">All</button>
+
+            <button onclick="filterImages('nature')">Nature</button>
+
+            <button onclick="filterImages('city')">City</button>
+
+            <button onclick="filterImages('animals')">Animals</button>
+
+            <button onclick="filterImages('mountains')">Mountains</button>
+
+            <button onclick="filterImages('beach')">Beach</button>
+
+        </div>
+
+    </section>
+
+    <!-- ================= GALLERY ================= -->
+
+    <section class="gallery" id="gallery">
+
+        <!-- Nature -->
+
+        <div class="gallery-item nature">
+
+            <img src="https://wallpapercave.com/wp/wp10238280.jpg" alt="Nature">
+
+            <div class="overlay">
+
+                <h3>Beautiful Nature</h3>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item nature">
+
+            <img src="https://png.pngtree.com/background/20250426/original/pngtree-a-lush-green-forest-scene-with-mist-filling-the-air-picture-image_16466000.jpg" alt="Nature">
+
+            <div class="overlay">
+
+                <h3>Green Forest</h3>
+
+            </div>
+
+        </div>
+
+        <!-- City -->
+
+        <div class="gallery-item city">
+
+            <img src="https://wallpaperaccess.com/full/1940042.jpg" alt="City">
+
+            <div class="overlay">
+
+                <h3>Modern City</h3>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item city">
+
+            <img src="https://static.vecteezy.com/system/resources/thumbnails/033/591/325/small_2x/a-village-at-night-with-lights-on-the-road-ai-generated-photo.jpg" alt="City">
+
+            <div class="overlay">
+
+                <h3>Night Lights</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Animals -->
+
+        <div class="gallery-item animals">
+
+            <img src="https://4kwallpapers.com/images/wallpapers/bengal-tiger-forest-predator-jungle-wild-cat-5k-1920x1080-8605.jpg" alt="Animal">
+
+            <div class="overlay">
+
+                <h3>Wild Animal</h3>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item animals">
+
+            <img src="https://wallpaperaccess.com/full/3668439.jpg" alt="Animal">
+
+            <div class="overlay">
+
+                <h3>Beautiful Bird</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Mountains -->
+
+        <div class="gallery-item mountains">
+
+            <img src="https://wallpaperset.com/w/full/5/4/8/232642.jpg" alt="Mountain">
+
+            <div class="overlay">
+
+                <h3>Snow Mountain</h3>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item mountains">
+
+            <img src="https://c.wallhere.com/photos/3e/b3/1200x800_px_clouds_field_forest_landscape_mountain_nature_Red_Sky-704938.jpg!d" alt="Mountain">
+
+            <div class="overlay">
+
+                <h3>Mountain View</h3>
+
+            </div>
+
+        </div>
+
+        <!-- Beach -->
+
+        <div class="gallery-item beach">
+
+            <img src="https://portsofcallresort.com/wp-content/uploads/sunny-beach-wallpaper.jpg" alt="Beach">
+
+            <div class="overlay">
+
+                <h3>Sunny Beach</h3>
+
+            </div>
+
+        </div>
+
+        <div class="gallery-item beach">
+
+            <img src="https://media.bizj.us/view/img/10304667/howtoblueocean*1200xx3864-2183-0-44.jpg" alt="Beach">
+
+            <div class="overlay">
+
+                <h3>Blue Ocean</h3>
+
+            </div>
+
+            <div class="logo">
+                <a href="#home" class="logo"></a>
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- ================= LIGHTBOX ================= -->
+
+    <div class="lightbox">
+
+        <span class="close">&times;</span>
+
+        <button class="prev">
+            <i class="fa-solid fa-angle-left"></i>
+        </button>
+
+        <img src="" class="lightbox-image" alt="">
+
+        <button class="next">
+            <i class="fa-solid fa-angle-right"></i>
+        </button>
+
+        <p class="image-title"></p>
+
+        <div class="counter"></div>
+
+    </div>
+
+    <!-- ================= SCROLL TO TOP ================= -->
+
+    <button id="topBtn">
+
+        <i class="fa-solid fa-arrow-up"></i>
+
+    </button>
+
+    <!-- ================= FOOTER ================= -->
+
+    <footer id="contact">
+
+    <h2>Thank You ❤️</h2>
+
+    <p>Designed & Developed by <strong>Ragavi R</strong></p>
+
+    <p>Frontend Developer | Python Programmer</p>
+
+    <div class="social-icons">
+
+        <a href="https://www.linkedin.com/in/ragavi-ramar-804a572a4"
+           target="_blank"
+           aria-label="LinkedIn">
+            <i class="fab fa-linkedin"></i>
+        </a>
+
+        <a href="https://github.com/RAGAVI2473"
+           target="_blank"
+           aria-label="GitHub">
+            <i class="fab fa-github"></i>
+        </a>
+
+    </div>
+
+    <p class="copyright">
+        © 2026 Ragavi R. All Rights Reserved.
+    </p>
+
+</footer>
+
+    <!-- JavaScript -->
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
